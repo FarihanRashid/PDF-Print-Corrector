@@ -154,3 +154,11 @@ python main.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Calibrating a printer (no guessing)
+```
+python -m engine.calibration page test_page.pdf --paper A4      # then print it at 100% / actual size
+python -m engine.calibration compute --left 5.7 --right 14.3 --top 4 --bottom 16
+```
+Measure with a ruler from each paper edge to the centre of the nearest cross mark (nominal 10 mm). The second
+command prints the horizontal / vertical offset (and, with `--span`, the scale) to enter in the app.
