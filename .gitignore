@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+build/
+dist/
+*.spec.bak
+settings.json
+profiles.json
+log.txt
+*.log

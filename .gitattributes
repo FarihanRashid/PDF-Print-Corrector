@@ -1,0 +1,21 @@
+# Normalize line endings so Windows and Git don't fight about them.
+
+* text=auto
+
+# Windows batch files must stay CRLF
+*.bat text eol=crlf
+
+# Python / text sources stay LF
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.spec text eol=lf
+*.json text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# Binary files - do not touch
+*.ico binary
+*.png binary
+*.exe binary
+*.zip binary
